@@ -1,0 +1,71 @@
+:root {
+
+  --bg-deep: #0f1b14;
+  --bg-deep-2: #0b1510;
+  --bg-panel: #16241c;
+  --brass: #c9a227;
+  --brass-bright: #e4c55e;
+  --parchment: #ede6d6;
+  --parchment-dim: #e2d9c4;
+  --ink: #211b12;
+  --ink-soft: #4a4335;
+  --bone: #f2efe4;
+  --muted: #8fa394;
+  --hairline: rgba(242, 239, 228, 0.14);
+  --hairline-ink: rgba(33, 27, 18, 0.16);
+  --error: #c1443b;
+  --error-bg: rgba(193, 68, 59, 0.1);
+  --success: #6b8f71;
+
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", monospace;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--bg-deep);
+  color: var(--bone);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--brass);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass-bright);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
